@@ -1,5 +1,5 @@
 # NL-2026-001
-# ERROR-5 — dompdf < 3.1.6 embutido (A06, componente desatualizado vulnerável)
+dompdf < 3.1.6 embutido (A06, componente desatualizado vulnerável)
 
 - **Classe:** OWASP **A06** (Vulnerable & Outdated Components). Lead vindo da caça de cadeia de suprimentos
   (`provisionamento/inventario_componentes.py`), 25/12/2026.
